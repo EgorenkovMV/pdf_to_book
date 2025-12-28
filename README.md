@@ -1,22 +1,22 @@
 # pdf_to_book
 
-Programm to split given .pdf book scans in format:
-If starts with single page:
-    scan1: page1
-    scan2: page2, page3
+Simple python script to split given .pdf book scans in format:<br />
+if starts with single page:<br />
+    scan1: page1;<br />
+    scan2: page2, page3;<br />
     ...
 
-if starts from double:
-    scan1: page1, page2
-    scan2: page3, page4
+if starts from double:<br />
+    scan1: page1, page2;<br />
+    scan2: page3, page4;<br />
     ...
 
-into the format sutable for printing in small booklets. Booklets then can be printed and sewn together
-Format example (BOOKLET_SIZE_PAGES = 8):
-    scan1: page8, page1
-    scan2: page2, page7
-    scan3: page6, page3
-    scan4: page4, page5
+into the format sutable for printing in small booklets. Booklets then can be printed and sewn together<br />
+Format example (BOOKLET_SIZE_PAGES = 8):<br />
+    scan1: page8, page1;<br />
+    scan2: page2, page7;<br />
+    scan3: page6, page3;<br />
+    scan4: page4, page5;<br />
 
 Assumptions made:
 
@@ -26,16 +26,15 @@ Assumptions made:
 
 ## Setup
 
-Only tested on Windows 10
+Only tested on Windows 10. 
 
 ### poppler
 
-- [Download](https://github.com/oschwartz10612/poppler-windows/releases/) and unpack
-- Add poppler to PATH
+[Download](https://github.com/oschwartz10612/poppler-windows/releases/) and unpack
 
 ### pip deps
 
 - pdf2image (poppler wrapper)
-- fpdf2
-- opencv-python
+- fpdf2 (creates PDFs)
+- opencv-python (processes images)
     - PIL
