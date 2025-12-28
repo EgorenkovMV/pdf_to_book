@@ -1,0 +1,6 @@
+output/*
+temp_img/*
+poppler/*
+.vscode/*
+venv/*
+*.pdf
